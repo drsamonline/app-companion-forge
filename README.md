@@ -1,5 +1,11 @@
 # Companion Forge
 
+<!-- visual:start -->
+<p align="center">
+  <img src="assets/readme/card.svg" alt="app-companion-forge — Forge tooling, not a product app — an offline pocket console for the Forge system." width="100%">
+</p>
+<!-- visual:end -->
+
 <!-- shot:start -->
 
 ![Screenshot](docs/shot.png)
